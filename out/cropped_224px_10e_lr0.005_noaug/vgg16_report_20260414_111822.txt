@@ -1,0 +1,26 @@
+                 precision    recall  f1-score   support
+
+      Brick_1x1       0.83      0.60      0.70        48
+      Brick_1x2       0.34      0.32      0.33        37
+      Brick_1x3       0.46      0.64      0.53        42
+      Brick_1x4       0.69      0.61      0.65        54
+      Brick_2x2       0.74      0.77      0.76        44
+    Brick_2x2_L       0.76      0.75      0.76        60
+Brick_2x2_Slope       0.83      0.57      0.68        35
+      Brick_2x3       0.70      0.45      0.55        42
+      Brick_2x4       0.76      0.72      0.74        53
+      Plate_1x1       0.50      0.96      0.66        47
+Plate_1x1_Round       1.00      0.97      0.99        40
+Plate_1x1_Slope       0.90      0.75      0.82        80
+      Plate_1x2       0.70      0.45      0.55        47
+Plate_1x2_Grill       0.98      0.94      0.96        51
+      Plate_1x3       0.72      0.72      0.72        47
+      Plate_1x4       0.76      0.85      0.81        34
+      Plate_2x2       0.72      0.83      0.77        41
+    Plate_2x2_L       0.76      0.91      0.83        53
+      Plate_2x3       0.56      0.77      0.65        26
+      Plate_2x4       0.89      0.69      0.77        35
+
+       accuracy                           0.72       916
+      macro avg       0.73      0.71      0.71       916
+   weighted avg       0.74      0.72      0.72       916
